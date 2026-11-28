@@ -2,7 +2,7 @@
 
 A simple system monitor written in C.
 
-Monitors CPU, RAM, swap and disk usage.
+Monitors CPU usage, model and frequency, RAM, swap, disk and uptime.
 
 ## Compile
 
